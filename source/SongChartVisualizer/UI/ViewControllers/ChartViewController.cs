@@ -65,7 +65,7 @@ namespace SongChartVisualizer.UI.ViewControllers
 
 		public void Initialize()
 		{
-			var is360Level = _beatmapKey.beatmapCharacteristic.requires360Movement;
+			var is360Level = _beatmapKey.characteristic.Requires360Movement();
 			var pos = is360Level ? _config.Chart360LevelPosition : _config.ChartStandardLevelPosition;
 			var rot = is360Level
 				? Quaternion.Euler(_config.Chart360LevelRotation)
