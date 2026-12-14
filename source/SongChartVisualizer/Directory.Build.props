@@ -6,6 +6,7 @@
 		<BSMTProjectType>BSIPA</BSMTProjectType>
 		<GenerateManifest>True</GenerateManifest>
 		<BaseManifestPath>manifest.json</BaseManifestPath>
+		<Version>1.1.11+modpack.1</Version>
 	</PropertyGroup>
 
 	<!-- Overriding default csproj property values which would otherwise interfere with the manifest regeneration. -->
